@@ -1,0 +1,411 @@
+
+================================================================================
+架构: amd64
+================================================================================
+包数量: 64
+--------------------------------------------------------------------------------
+源码包                                      版本                        二进制包
+--------------------------------------------------------------------------------
+amd64-microcode                          3.20251202.1              amd64-microcode
+cups-filters                             1.28.17-3.1~deepin4       cups-browsed
+cups-filters                             1.28.17-3.1~deepin4       cups-filters
+cups-filters                             1.28.17-3.1~deepin4       cups-filters-core-drivers
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters-dev
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters1
+cups-filters                             1.28.17-3.1~deepin4       libfontembed-dev
+cups-filters                             1.28.17-3.1~deepin4       libfontembed1
+dnsmasq                                  2.91-1                    dnsmasq
+dnsmasq                                  2.91-1                    dnsmasq-base
+dnsmasq                                  2.91-1                    dnsmasq-base-lua
+dnsmasq                                  2.91-1                    dnsmasq-utils
+dpkg                                     1.22.6deepin12-3          dpkg
+dpkg                                     1.22.6deepin12-3          dpkg-dev
+dpkg                                     1.22.6deepin12-3          dselect
+dpkg                                     1.22.6deepin12-3          libdpkg-dev
+dpkg                                     1.22.6deepin12-3          libdpkg-perl
+gawk                                     1:5.1.0-1deepin1          gawk
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0-dev
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-0
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-0
+glib2.0                                  2.80.1-1deepin3           libglib2.0-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-data
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-doc
+glib2.0                                  2.80.1-1deepin3           libglib2.0-tests
+glib2.0                                  2.80.1-1deepin3           libglib2.0-udeb
+glibc                                    2.38-6deepin19            glibc-doc
+glibc                                    2.38-6deepin19            glibc-source
+glibc                                    2.38-6deepin19            libc-bin
+glibc                                    2.38-6deepin19            libc-dev-bin
+glibc                                    2.38-6deepin19            libc-devtools
+glibc                                    2.38-6deepin19            libc-l10n
+glibc                                    2.38-6deepin19            libc6
+glibc                                    2.38-6deepin19            libc6-dbg
+glibc                                    2.38-6deepin19            libc6-dev
+glibc                                    2.38-6deepin19            libc6-dev-i386
+glibc                                    2.38-6deepin19            libc6-dev-x32
+glibc                                    2.38-6deepin19            libc6-i386
+glibc                                    2.38-6deepin19            libc6-udeb
+glibc                                    2.38-6deepin19            libc6-x32
+glibc                                    2.38-6deepin19            locales
+glibc                                    2.38-6deepin19            locales-all
+glibc                                    2.38-6deepin19            nscd
+libsixel                                 1.10.5-1                  libsixel-bin
+libsixel                                 1.10.5-1                  libsixel-dev
+libsixel                                 1.10.5-1                  libsixel-examples
+libsixel                                 1.10.5-1                  libsixel1
+libsndfile                               1.0.31-2deepin2           libsndfile1
+libsndfile                               1.0.31-2deepin2           libsndfile1-dev
+libsndfile                               1.0.31-2deepin2           sndfile-programs
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0-dbg
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-dev
+lua5.4                                   5.4.4-3+deb12u1           lua5.4
+orc                                      1:0.4.32-2deepin1         liborc-0.4-0
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev-bin
+orc                                      1:0.4.32-2deepin1         liborc-0.4-doc
+
+================================================================================
+架构: arm64
+================================================================================
+包数量: 59
+--------------------------------------------------------------------------------
+源码包                                      版本                        二进制包
+--------------------------------------------------------------------------------
+cups-filters                             1.28.17-3.1~deepin4       cups-browsed
+cups-filters                             1.28.17-3.1~deepin4       cups-filters
+cups-filters                             1.28.17-3.1~deepin4       cups-filters-core-drivers
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters-dev
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters1
+cups-filters                             1.28.17-3.1~deepin4       libfontembed-dev
+cups-filters                             1.28.17-3.1~deepin4       libfontembed1
+dnsmasq                                  2.91-1                    dnsmasq
+dnsmasq                                  2.91-1                    dnsmasq-base
+dnsmasq                                  2.91-1                    dnsmasq-base-lua
+dnsmasq                                  2.91-1                    dnsmasq-utils
+dpkg                                     1.22.6deepin12-3          dpkg
+dpkg                                     1.22.6deepin12-3          dpkg-dev
+dpkg                                     1.22.6deepin12-3          dselect
+dpkg                                     1.22.6deepin12-3          libdpkg-dev
+dpkg                                     1.22.6deepin12-3          libdpkg-perl
+gawk                                     1:5.1.0-1deepin1          gawk
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0-dev
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-0
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-0
+glib2.0                                  2.80.1-1deepin3           libglib2.0-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-data
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-doc
+glib2.0                                  2.80.1-1deepin3           libglib2.0-tests
+glib2.0                                  2.80.1-1deepin3           libglib2.0-udeb
+glibc                                    2.38-6deepin19            glibc-doc
+glibc                                    2.38-6deepin19            glibc-source
+glibc                                    2.38-6deepin19            libc-bin
+glibc                                    2.38-6deepin19            libc-dev-bin
+glibc                                    2.38-6deepin19            libc-devtools
+glibc                                    2.38-6deepin19            libc-l10n
+glibc                                    2.38-6deepin19            libc6
+glibc                                    2.38-6deepin19            libc6-dbg
+glibc                                    2.38-6deepin19            libc6-dev
+glibc                                    2.38-6deepin19            libc6-udeb
+glibc                                    2.38-6deepin19            locales
+glibc                                    2.38-6deepin19            locales-all
+glibc                                    2.38-6deepin19            nscd
+libsixel                                 1.10.5-1                  libsixel-bin
+libsixel                                 1.10.5-1                  libsixel-dev
+libsixel                                 1.10.5-1                  libsixel-examples
+libsixel                                 1.10.5-1                  libsixel1
+libsndfile                               1.0.31-2deepin2           libsndfile1
+libsndfile                               1.0.31-2deepin2           libsndfile1-dev
+libsndfile                               1.0.31-2deepin2           sndfile-programs
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0-dbg
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-dev
+lua5.4                                   5.4.4-3+deb12u1           lua5.4
+orc                                      1:0.4.32-2deepin1         liborc-0.4-0
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev-bin
+orc                                      1:0.4.32-2deepin1         liborc-0.4-doc
+
+================================================================================
+架构: loong64
+================================================================================
+包数量: 59
+--------------------------------------------------------------------------------
+源码包                                      版本                        二进制包
+--------------------------------------------------------------------------------
+cups-filters                             1.28.17-3.1~deepin4       cups-browsed
+cups-filters                             1.28.17-3.1~deepin4       cups-filters
+cups-filters                             1.28.17-3.1~deepin4       cups-filters-core-drivers
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters-dev
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters1
+cups-filters                             1.28.17-3.1~deepin4       libfontembed-dev
+cups-filters                             1.28.17-3.1~deepin4       libfontembed1
+dnsmasq                                  2.91-1                    dnsmasq
+dnsmasq                                  2.91-1                    dnsmasq-base
+dnsmasq                                  2.91-1                    dnsmasq-base-lua
+dnsmasq                                  2.91-1                    dnsmasq-utils
+dpkg                                     1.22.6deepin12-3          dpkg
+dpkg                                     1.22.6deepin12-3          dpkg-dev
+dpkg                                     1.22.6deepin12-3          dselect
+dpkg                                     1.22.6deepin12-3          libdpkg-dev
+dpkg                                     1.22.6deepin12-3          libdpkg-perl
+gawk                                     1:5.1.0-1deepin1          gawk
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0-dev
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-0
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-0
+glib2.0                                  2.80.1-1deepin3           libglib2.0-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-data
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-doc
+glib2.0                                  2.80.1-1deepin3           libglib2.0-tests
+glib2.0                                  2.80.1-1deepin3           libglib2.0-udeb
+glibc                                    2.38-6deepin19            glibc-doc
+glibc                                    2.38-6deepin19            glibc-source
+glibc                                    2.38-6deepin19            libc-bin
+glibc                                    2.38-6deepin19            libc-dev-bin
+glibc                                    2.38-6deepin19            libc-devtools
+glibc                                    2.38-6deepin19            libc-l10n
+glibc                                    2.38-6deepin19            libc6
+glibc                                    2.38-6deepin19            libc6-dbg
+glibc                                    2.38-6deepin19            libc6-dev
+glibc                                    2.38-6deepin19            libc6-udeb
+glibc                                    2.38-6deepin19            locales
+glibc                                    2.38-6deepin19            locales-all
+glibc                                    2.38-6deepin19            nscd
+libsixel                                 1.10.5-1                  libsixel-bin
+libsixel                                 1.10.5-1                  libsixel-dev
+libsixel                                 1.10.5-1                  libsixel-examples
+libsixel                                 1.10.5-1                  libsixel1
+libsndfile                               1.0.31-2deepin2           libsndfile1
+libsndfile                               1.0.31-2deepin2           libsndfile1-dev
+libsndfile                               1.0.31-2deepin2           sndfile-programs
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0-dbg
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-dev
+lua5.4                                   5.4.4-3+deb12u1           lua5.4
+orc                                      1:0.4.32-2deepin1         liborc-0.4-0
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev-bin
+orc                                      1:0.4.32-2deepin1         liborc-0.4-doc
+
+================================================================================
+架构: mips64el
+================================================================================
+包数量: 63
+--------------------------------------------------------------------------------
+源码包                                      版本                        二进制包
+--------------------------------------------------------------------------------
+cups-filters                             1.28.17-3.1~deepin4       cups-browsed
+cups-filters                             1.28.17-3.1~deepin4       cups-filters
+cups-filters                             1.28.17-3.1~deepin4       cups-filters-core-drivers
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters-dev
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters1
+cups-filters                             1.28.17-3.1~deepin4       libfontembed-dev
+cups-filters                             1.28.17-3.1~deepin4       libfontembed1
+dnsmasq                                  2.91-1                    dnsmasq
+dnsmasq                                  2.91-1                    dnsmasq-base
+dnsmasq                                  2.91-1                    dnsmasq-base-lua
+dnsmasq                                  2.91-1                    dnsmasq-utils
+dpkg                                     1.22.6deepin12-3          dpkg
+dpkg                                     1.22.6deepin12-3          dpkg-dev
+dpkg                                     1.22.6deepin12-3          dselect
+dpkg                                     1.22.6deepin12-3          libdpkg-dev
+dpkg                                     1.22.6deepin12-3          libdpkg-perl
+gawk                                     1:5.1.0-1deepin1          gawk
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0-dev
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-0
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-0
+glib2.0                                  2.80.1-1deepin3           libglib2.0-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-data
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-doc
+glib2.0                                  2.80.1-1deepin3           libglib2.0-tests
+glib2.0                                  2.80.1-1deepin3           libglib2.0-udeb
+glibc                                    2.38-6deepin19            glibc-doc
+glibc                                    2.38-6deepin19            glibc-source
+glibc                                    2.38-6deepin19            libc-bin
+glibc                                    2.38-6deepin19            libc-dev-bin
+glibc                                    2.38-6deepin19            libc-devtools
+glibc                                    2.38-6deepin19            libc-l10n
+glibc                                    2.38-6deepin19            libc6
+glibc                                    2.38-6deepin19            libc6-dbg
+glibc                                    2.38-6deepin19            libc6-dev
+glibc                                    2.38-6deepin19            libc6-dev-mips32
+glibc                                    2.38-6deepin19            libc6-dev-mipsn32
+glibc                                    2.38-6deepin19            libc6-mips32
+glibc                                    2.38-6deepin19            libc6-mipsn32
+glibc                                    2.38-6deepin19            libc6-udeb
+glibc                                    2.38-6deepin19            locales
+glibc                                    2.38-6deepin19            locales-all
+glibc                                    2.38-6deepin19            nscd
+libsixel                                 1.10.5-1                  libsixel-bin
+libsixel                                 1.10.5-1                  libsixel-dev
+libsixel                                 1.10.5-1                  libsixel-examples
+libsixel                                 1.10.5-1                  libsixel1
+libsndfile                               1.0.31-2deepin2           libsndfile1
+libsndfile                               1.0.31-2deepin2           libsndfile1-dev
+libsndfile                               1.0.31-2deepin2           sndfile-programs
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0-dbg
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-dev
+lua5.4                                   5.4.4-3+deb12u1           lua5.4
+orc                                      1:0.4.32-2deepin1         liborc-0.4-0
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev-bin
+orc                                      1:0.4.32-2deepin1         liborc-0.4-doc
+
+================================================================================
+架构: riscv64
+================================================================================
+包数量: 59
+--------------------------------------------------------------------------------
+源码包                                      版本                        二进制包
+--------------------------------------------------------------------------------
+cups-filters                             1.28.17-3.1~deepin4       cups-browsed
+cups-filters                             1.28.17-3.1~deepin4       cups-filters
+cups-filters                             1.28.17-3.1~deepin4       cups-filters-core-drivers
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters-dev
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters1
+cups-filters                             1.28.17-3.1~deepin4       libfontembed-dev
+cups-filters                             1.28.17-3.1~deepin4       libfontembed1
+dnsmasq                                  2.91-1                    dnsmasq
+dnsmasq                                  2.91-1                    dnsmasq-base
+dnsmasq                                  2.91-1                    dnsmasq-base-lua
+dnsmasq                                  2.91-1                    dnsmasq-utils
+dpkg                                     1.22.6deepin12-3          dpkg
+dpkg                                     1.22.6deepin12-3          dpkg-dev
+dpkg                                     1.22.6deepin12-3          dselect
+dpkg                                     1.22.6deepin12-3          libdpkg-dev
+dpkg                                     1.22.6deepin12-3          libdpkg-perl
+gawk                                     1:5.1.0-1deepin1          gawk
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0-dev
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-0
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-0
+glib2.0                                  2.80.1-1deepin3           libglib2.0-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-data
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-doc
+glib2.0                                  2.80.1-1deepin3           libglib2.0-tests
+glib2.0                                  2.80.1-1deepin3           libglib2.0-udeb
+glibc                                    2.38-6deepin19            glibc-doc
+glibc                                    2.38-6deepin19            glibc-source
+glibc                                    2.38-6deepin19            libc-bin
+glibc                                    2.38-6deepin19            libc-dev-bin
+glibc                                    2.38-6deepin19            libc-devtools
+glibc                                    2.38-6deepin19            libc-l10n
+glibc                                    2.38-6deepin19            libc6
+glibc                                    2.38-6deepin19            libc6-dbg
+glibc                                    2.38-6deepin19            libc6-dev
+glibc                                    2.38-6deepin19            libc6-udeb
+glibc                                    2.38-6deepin19            locales
+glibc                                    2.38-6deepin19            locales-all
+glibc                                    2.38-6deepin19            nscd
+libsixel                                 1.10.5-1                  libsixel-bin
+libsixel                                 1.10.5-1                  libsixel-dev
+libsixel                                 1.10.5-1                  libsixel-examples
+libsixel                                 1.10.5-1                  libsixel1
+libsndfile                               1.0.31-2deepin2           libsndfile1
+libsndfile                               1.0.31-2deepin2           libsndfile1-dev
+libsndfile                               1.0.31-2deepin2           sndfile-programs
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0-dbg
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-dev
+lua5.4                                   5.4.4-3+deb12u1           lua5.4
+orc                                      1:0.4.32-2deepin1         liborc-0.4-0
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev-bin
+orc                                      1:0.4.32-2deepin1         liborc-0.4-doc
+
+================================================================================
+架构: sw64
+================================================================================
+包数量: 59
+--------------------------------------------------------------------------------
+源码包                                      版本                        二进制包
+--------------------------------------------------------------------------------
+cups-filters                             1.28.17-3.1~deepin4       cups-browsed
+cups-filters                             1.28.17-3.1~deepin4       cups-filters
+cups-filters                             1.28.17-3.1~deepin4       cups-filters-core-drivers
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters-dev
+cups-filters                             1.28.17-3.1~deepin4       libcupsfilters1
+cups-filters                             1.28.17-3.1~deepin4       libfontembed-dev
+cups-filters                             1.28.17-3.1~deepin4       libfontembed1
+dnsmasq                                  2.91-1                    dnsmasq
+dnsmasq                                  2.91-1                    dnsmasq-base
+dnsmasq                                  2.91-1                    dnsmasq-base-lua
+dnsmasq                                  2.91-1                    dnsmasq-utils
+dpkg                                     1.22.6deepin12-3          dpkg
+dpkg                                     1.22.6deepin12-3          dpkg-dev
+dpkg                                     1.22.6deepin12-3          dselect
+dpkg                                     1.22.6deepin12-3          libdpkg-dev
+dpkg                                     1.22.6deepin12-3          libdpkg-perl
+gawk                                     1:5.1.0-1deepin1          gawk
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-girepository-3.0-dev
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0
+glib2.0                                  2.80.1-1deepin3           gir1.2-glib-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-0
+glib2.0                                  2.80.1-1deepin3           libgirepository-2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-0
+glib2.0                                  2.80.1-1deepin3           libglib2.0-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-data
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev
+glib2.0                                  2.80.1-1deepin3           libglib2.0-dev-bin
+glib2.0                                  2.80.1-1deepin3           libglib2.0-doc
+glib2.0                                  2.80.1-1deepin3           libglib2.0-tests
+glib2.0                                  2.80.1-1deepin3           libglib2.0-udeb
+glibc                                    2.38-6deepin19            glibc-doc
+glibc                                    2.38-6deepin19            glibc-source
+glibc                                    2.38-6deepin19            libc-bin
+glibc                                    2.38-6deepin19            libc-dev-bin
+glibc                                    2.38-6deepin19            libc-devtools
+glibc                                    2.38-6deepin19            libc-l10n
+glibc                                    2.38-6deepin19            libc6
+glibc                                    2.38-6deepin19            libc6-dbg
+glibc                                    2.38-6deepin19            libc6-dev
+glibc                                    2.38-6deepin19            libc6-udeb
+glibc                                    2.38-6deepin19            locales
+glibc                                    2.38-6deepin19            locales-all
+glibc                                    2.38-6deepin19            nscd
+libsixel                                 1.10.5-1                  libsixel-bin
+libsixel                                 1.10.5-1                  libsixel-dev
+libsixel                                 1.10.5-1                  libsixel-examples
+libsixel                                 1.10.5-1                  libsixel1
+libsndfile                               1.0.31-2deepin2           libsndfile1
+libsndfile                               1.0.31-2deepin2           libsndfile1-dev
+libsndfile                               1.0.31-2deepin2           sndfile-programs
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-0-dbg
+lua5.4                                   5.4.4-3+deb12u1           liblua5.4-dev
+lua5.4                                   5.4.4-3+deb12u1           lua5.4
+orc                                      1:0.4.32-2deepin1         liborc-0.4-0
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev
+orc                                      1:0.4.32-2deepin1         liborc-0.4-dev-bin
+orc                                      1:0.4.32-2deepin1         liborc-0.4-doc

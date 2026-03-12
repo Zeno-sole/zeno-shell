@@ -1,0 +1,9 @@
+- CVE-2025-9817: SSH dissector crash
+- CVE-2025-11626: MONGO dissector infinite loop
+- CVE-2025-13499: Kafka dissector crash
+- CVE-2025-13945: HTTP3 dissector crash
+- CVE-2025-13946: MEGACO dissector infinite loop
+- CVE-2026-0959: IEEE 802.11 protocol dissector crash
+- CVE-2026-0960: HTTP3 protocol dissector infinite loop
+- CVE-2026-0961: BLF file parser crash
+- CVE-2026-0962: SOME/IP-SD protocol dissector crash

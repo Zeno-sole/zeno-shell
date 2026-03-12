@@ -1,0 +1,87 @@
+amd64-microcode (3.20251202.1) unstable; urgency=medium
+
+  * Update package data from linux-firmware 20251202
+    * ATTENTION: regression risk if backported to stable or LTS.
+      The amd processor microcode updates in this release will not load on
+      systems with outdated BIOS vulnerable to "Entrysign" unless a number of
+      kernel patches are present.
+    * amd-tee: update AMD PMF TA Firmware to v3.1.
+    * amd-ucode: update with release 2025-12-02:
+      + SECURITY UPDATE (AMD-SB-7055 / CVE-2025-62626)
+        Fix RDSEED Failure on more AMD Zen 5 Processor models
+        (closes: #1120005)
+    * amd-ucode: update with release 2025-11-13:
+      + SECURITY UPDATE (AMD-SB-7055 / CVE-2025-62626)
+        Fix RDSEED Failure on more AMD Zen 5 Processor models
+    * amd-ucode: update with release 2025-10-30:
+      + SECURITY UPDATE (AMD-SB-7055 / CVE-2025-62626)
+        Fix RDSEED Failure on some AMD Zen 5 Processor models
+    + amd-ucode: update with release 2025-10-27:
+      * This is the final microcode release for systems that have not
+        been updated to fix vulnerability AMD-SB-7033 "Entrysign").
+      * A kernel update is needed for the microcode driver to be able
+        to select the appropriate microcode updates for outdated system
+        firmware vulnerable to "Entrysign".
+      * On non-updated kernels, this will potentially *regress* the
+        microcode version on the running system back to the one in the
+        (outdated, unpatched-for-Entrysign) BIOS.
+    + amd-ucode: update with release 2025-07-29:
+      + SECURITY UPDATE (AMD-SB-7029: CVE-2024-36350, CVE-2024-36357):
+        Mitigate transient execution vulnerabilities in some AMD processors
+        which might allow an attacker to infer data from previous stores
+        (TSA-SQ) or data in the L1D cache (TSA-L1), potentially resulting in
+        the leakage of privileged information and sensitive information across
+        priviledged boundaries (closes: #1109035)
+      * NOTE: Requires kernel and hypervisor changes for the security
+        mitigations to be applied (issue VERW instruction at appropriate
+        times).
+  * initramfs: guard against copying non-microcode data into the
+    early-initramfs bundle, for the benefit of those that copy all files from
+    linux-firmware into /lib/firmware/*.  Thanks to Eric Valette for tracking
+    it down (closes: #1101350)
+  * debian/control: recommend cpio (closes: #1110987)
+  * NEWS.Debian: update for post-Entrysign microcode updates
+    Document that kernel patches are needed to avoid regressing the microcode
+    release on vulnerable Zen2/3/4 systems (family 0x19), and also that these
+    systems will not receive any future microcode updates.
+
+ -- Henrique de Moraes Holschuh <hmh@debian.org>  Sat, 06 Dec 2025 12:04:29 -0300
+
+amd64-microcode (3.20250311.1) unstable; urgency=medium
+
+  * Update package data from linux-firmware 20250311
+  * New AMD-SEV firmware from AMD upstream (20250221)
+    * SECURITY UPDATE (AMD-SB-3019 / CVE-2024-56161):
+      Update remote attestation to be compatible with AMD systems with
+      up-to-date firmware (i.e. which fixes "EntrySign"), and update
+      AMD-SEV for AMD-SB-3019 mitigations.  Note that this AMD-SEV
+      update DOES NOT FIX the microcode "EntrySign" vulnerability.
+      (closes: #1095470)
+    + Updated SEV firmware:
+        Family 17h models 30h-3fh: version 0.24 build 20
+        Family 19h models 00h-0fh: version 1.55 build 29
+        Family 19h models 10h-1fh: version 1.55 build 39
+        Family 19h models a0h-afh: version 1.55 build 39
+      + New SEV firmware:
+        Family 1ah models 00h-0fh: version 1.55 build 54
+  * New AMD microcode updates from AMD upstream (20241121)
+    + Add patches for many (non-server) family 19h processors
+    * Updated Microcode patches:
+      + Family=0x17 Model=0xa0 Stepping=0x00: Patch=0x08a0000a
+    * New Microcode patches:
+      + Family=0x17 Model=0x60 Stepping=0x01: Patch=0x0860010d
+      + Family=0x17 Model=0x68 Stepping=0x01: Patch=0x08608108
+      + Family=0x17 Model=0x71 Stepping=0x00: Patch=0x08701034
+      + Family=0x19 Model=0x08 Stepping=0x02: Patch=0x0a00820c
+      + Family=0x19 Model=0x18 Stepping=0x01: Patch=0x0a108108
+      + Family=0x19 Model=0x21 Stepping=0x00: Patch=0x0a20102d
+      + Family=0x19 Model=0x21 Stepping=0x02: Patch=0x0a201210
+      + Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404107
+      + Family=0x19 Model=0x50 Stepping=0x00: Patch=0x0a500011
+      + Family=0x19 Model=0x61 Stepping=0x02: Patch=0x0a601209
+      + Family=0x19 Model=0x74 Stepping=0x01: Patch=0x0a704107
+      + Family=0x19 Model=0x75 Stepping=0x02: Patch=0x0a705206
+      + Family=0x19 Model=0x78 Stepping=0x00: Patch=0x0a708007
+      + Family=0x19 Model=0x7c Stepping=0x00: Patch=0x0a70c005
+
+ -- Henrique de Moraes Holschuh <hmh@debian.org>  Sun, 23 Mar 2025 21:13:20 -0300

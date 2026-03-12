@@ -1,0 +1,7 @@
+# 这是注释行
+deb [trusted=yes] https://repo1.example.com/ unstable main
+
+deb https://repo2.example.com/ ./ main # 这是行内注释
+
+# 另一个注释
+deb [trusted=yes] https://repo3.example.com/ testing contrib

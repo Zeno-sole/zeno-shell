@@ -1,0 +1,966 @@
+{
+  "login_success": false,
+  "login_attempts": [
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "crypto/rsa: decryption error"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "crypto/rsa: decryption error"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "url": "https://crp.uniontech.com/api/login",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 500,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "illegal base64 data at input byte 9"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/auth/login",
+      "url": "https://crp.uniontech.com/auth/login",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/auth/login",
+      "url": "https://crp.uniontech.com/api/auth/login",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/user/login",
+      "url": "https://crp.uniontech.com/user/login",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/login",
+      "url": "https://crp.uniontech.com/login",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/user/login",
+      "url": "https://crp.uniontech.com/api/user/login",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/api/token",
+      "url": "https://crp.uniontech.com/api/token",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 400,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "missing or malformed jwt"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 1,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 2,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 3,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 4,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 5,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 6,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 7,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 8,
+      "content_type": "application/json",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 9,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    },
+    {
+      "endpoint": "/oauth/token",
+      "url": "https://crp.uniontech.com/oauth/token",
+      "format": 10,
+      "content_type": "application/x-www-form-urlencoded",
+      "status_code": 405,
+      "cookies": {},
+      "has_token": false,
+      "response": {
+        "message": "Method Not Allowed"
+      }
+    }
+  ],
+  "timestamp": "2026-03-09T11:06:47.868130"
+}
